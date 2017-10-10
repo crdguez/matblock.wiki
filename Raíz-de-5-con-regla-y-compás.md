@@ -5,4 +5,4 @@
 La idea es dibujar la diagonal de un rectángulo de dimensiones 20mmx10mm ya que aplicando el teorema de Pitágoras este medirá `\sqrt(500)`
 
 
-[raíz](http://mathurl.com/y8jlspph)
+![Raíz](http://mathurl.com/y8jlspph)
