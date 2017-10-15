@@ -22,7 +22,7 @@ Se dibujan
 
 |                  Bloque                  |               Renderizado                |
 | :--------------------------------------: | :--------------------------------------: |
-| <img src="./img/segmento.png" width="90%"> | <img src="./img/segmento_render.jpg" width="40%"> |
+| <img src="./img/segmento.png" width="100%"> | <img src="./img/segmento_render.jpg" width="100%"> |
 
 
 
