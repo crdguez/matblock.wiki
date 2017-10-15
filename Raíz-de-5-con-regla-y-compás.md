@@ -18,13 +18,15 @@ Si dibujáramos un rectángulo de 2x1 con su vértice inferior izquierdo centrad
 
 ### Segmento de longitud raíz de 5
 
-Se dibujan dos puntos mediante el bloque *2D Shapes --> circle* de radio muy pequeño (0.1 mm). Los puntos se colocan en las coordenadas *(0,0) y (2,1)* mediante el bloque *Transform --> translate*. Por último con el bloque *Set Ops --> Hull* se unen ambos puntos.
+Se dibujan dos puntos mediante el bloque *2D Shapes --> circle* de radio muy pequeño (0.1 mm). Los puntos se colocan en las coordenadas *(0,0) y (2,1)* mediante el bloque *Transform --> translate*. Por último con el bloque *Set Ops --> Hull* se unen ambos puntos.	
 
 |                  Bloque                  |               Renderizado                |
 | :--------------------------------------: | :--------------------------------------: |
 | <img src="./img/segmento.png" width="100%"> | <img src="./img/segmento_render.png" width="50%"> |
 
 
+
+### Compás 
 
 
 
