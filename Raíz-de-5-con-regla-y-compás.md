@@ -1,4 +1,10 @@
+
+
+
+
 # Raíz de 5 con Regla y Compás
+
+[TOC]
 
 ## Justificación
 
