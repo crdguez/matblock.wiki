@@ -1,4 +1,8 @@
-# Raíz de 5 con Regla y Compas
+# Raíz de 5 con Regla y Compás
+
+## Justificación
+
+La representación de números reales sobre la recta real permite abstraer la magnitud del número, al mismo tiempo que permite ordenar y comparar varios números. Existe un procedimiento general para representar un **radical**  usando regla y compás aplicando el teorema de Pitágoras. En este caso, el uso de "regla y compás" se simula mediante técnicas de modelado en 3D.
 
 ## La Teoría
 
@@ -8,8 +12,17 @@ La idea es dibujar la diagonal de un rectángulo de dimensiones 20mmx10mm (2x1 e
 
 ## El proceso
 
-Si dibujáramos un rectángulo de 2x1 con su vértice inferior izquierdo centrado en el origen, las coordenadas resultantes serían **(0,0), (2,0), (2,1) y (0,1)**. Luego una de las diagonales sería la que va del **(0,0) al (2,1)**
+Si dibujáramos un rectángulo de 2x1 con su vértice inferior izquierdo centrado en el origen, las coordenadas resultantes serían **(0,0), (2,0), (2,1) y (0,1)**. Luego una de las diagonales sería la que va del **(0,0) al (2,1)**. Además la longitu de esa diagona es la raíz de 5.
 
-<img src="./img/rectangulo.png" width="60%"> 
- 
+<img src="./img/rectangulo.png" width="80%"> 
+
+### Segmento de longitud raíz de 5
+
+Se dibujan
+
+|                  Bloque                  |               Renderizado                |
+| :--------------------------------------: | :--------------------------------------: |
+| <img src="./img/segmento.png" width="90%"> | <img src="./img/segmento_render.jpg" width="40%"> |
+
+
 
