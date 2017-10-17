@@ -53,5 +53,5 @@ Se "marca" la semirrecta real positiva con un bloque *2D Shapes --> square*. La 
 
 ## Enlaces
 
-[bloques_blockcad](https://www.blockscad3d.com/community/projects/51121)
+[raiz_de_5_blockscad](https://www.blockscad3d.com/community/projects/51121)
 
