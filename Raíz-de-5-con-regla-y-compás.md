@@ -51,3 +51,7 @@ Se "marca" la semirrecta real positiva con un bloque *2D Shapes --> square*. La 
 | :--------------------------------------: | :--------------------------------------: |
 | <img src="./img/corte.png" width="100%"> | <img src="./img/corte_render.png" width="50%"> |
 
+## Enlaces
+
+[bloques_blockcad](https://www.blockscad3d.com/community/projects/51121)
+
