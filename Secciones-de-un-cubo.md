@@ -1,0 +1,3 @@
+**Atribuciones:** *La presente documentación está basada en el fantástico trabajo[ Visión espacial: cortando un cubo. Pilar Alonso y Ángel Salar](https://www.google.es/search?source=hp&ei=oT4lW6qiFIfRswGPwK3IAw&q=Visi%C3%B3n+espacial%3A+cortando+un+cubo.+Pilar+Alonso+y+%C3%81ngel+Salar&oq=Visi%C3%B3n+espacial%3A+cortando+un+cubo.+Pilar+Alonso+y+%C3%81ngel+Salar&gs_l=psy-ab.3...1969.1969.0.2847.2.1.0.0.0.0.448.448.4-1.1.0....0...1c.1.64.psy-ab..1.0.0.0...0.to0Sm7m32bA)*
+# Introducción
+La siguiente secuencia de actividades 
