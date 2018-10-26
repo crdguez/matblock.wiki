@@ -8,7 +8,7 @@ Es una estrella de ocho puntas y aparece al superponer los centros de dos cuadra
 
 <img src="./img/estrella.png" width="60%">
 
-En Aragón resulta un ornamento muy característico del mudéjar, y en concreto del turolense. Tal es su relevancia que para hacer alusión a la Autovía Mudejar el escultor zaragozano Julio Tapia realizó una obra con dicha estrella. Podéis verla cuando vayáis por la Autovía o si no os queréis mover en este [enlace](https://www.esculturaurbanaaragon.com.es/psingra2.htm){:target="_blank"}.
+En Aragón resulta un ornamento muy característico del mudéjar, y en concreto del turolense. Tal es su relevancia que para hacer alusión a la Autovía Mudejar el escultor zaragozano Julio Tapia realizó una obra con dicha estrella. Podéis verla cuando vayáis por la Autovía o si no os queréis mover en este [enlace](https://www.esculturaurbanaaragon.com.es/psingra2.htm).
 
 Desde un punto de vista matemático, su modelado en 3d nos va a permitir trabajar conceptos como la intersección de conjuntos, traslaciones, rotaciones, ángulo central, apotemas, radios y relaciones entre los lados de un triángulo rectángulo (trigonometría).
 
